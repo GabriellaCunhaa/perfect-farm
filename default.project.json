@@ -1,0 +1,18 @@
+{
+  "name": "Fazenda",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Config": { "$path": "src/shared/Config.lua" }
+    },
+    "ServerScriptService": {
+      "Fazenda": { "$path": "src/server/Fazenda.server.lua" },
+      "DataService": { "$path": "src/server/DataService.lua" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Interface": { "$path": "src/client/Interface.client.lua" }
+      }
+    }
+  }
+}
